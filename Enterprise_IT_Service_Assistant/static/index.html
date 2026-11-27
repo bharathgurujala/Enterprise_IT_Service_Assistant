@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mourio AI</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="grid"></div>
+
+<div class="hero">
+
+    <div class="orb"></div>
+
+    <h1>MOURIO AI</h1>
+
+    <p>
+        CYBERNETIC IT OPERATIONS PLATFORM
+    </p>
+
+    <span class="online">
+        ● AI CORE ONLINE
+    </span>
+
+</div>
+
+<div class="cards">
+
+    <div class="card">
+        <h2>💻</h2>
+        <span>Assets</span>
+    </div>
+
+    <div class="card">
+        <h2>🎫</h2>
+        <span>Tickets</span>
+    </div>
+
+    <div class="card">
+        <h2>📚</h2>
+        <span>Policies</span>
+    </div>
+
+    <div class="card">
+        <h2>🛠️</h2>
+        <span>Support</span>
+    </div>
+
+</div>
+
+<div class="quick-buttons">
+
+<button onclick="fillPrompt('Show asset AST-1002')">
+💻 Asset Lookup
+</button>
+
+<button onclick="fillPrompt('What is INC-2041 status?')">
+🎫 Ticket
+</button>
+
+<button onclick="fillPrompt('What is laptop replacement policy?')">
+📚 Policy
+</button>
+
+<button onclick="fillPrompt('List support teams')">
+🛠️ Teams
+</button>
+
+</div>
+
+<div class="chat-container">
+
+<div id="chatMessages" class="chat-messages">
+
+<div class="message assistant">
+
+🚀 Welcome to Mourio AI.
+
+Cyber Core Online.
+
+Ask me about assets, tickets,
+policies or incident drafts.
+
+</div>
+
+</div>
+
+<div id="loader" class="loader hidden">
+
+<div class="race-track">
+
+<div class="runner dog">
+🐕‍🦺
+</div>
+
+<div class="runner robot">
+🤖
+</div>
+
+<div class="runner rocket">
+🚀
+</div>
+
+<div class="goal">
+🦴
+</div>
+
+</div>
+
+<div class="loader-text">
+
+<p>🐕 Fetching Assets...</p>
+
+<p>🤖 Consulting Mourio Core...</p>
+
+<p>🚀 Searching Knowledge Base...</p>
+
+</div>
+
+</div>
+
+<form id="chatForm">
+
+<textarea
+id="messageInput"
+placeholder="Ask Mourio AI..."
+required></textarea>
+
+<button type="submit">
+
+INITIATE QUERY
+
+</button>
+
+</form>
+
+</div>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
