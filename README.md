@@ -1,0 +1,28 @@
+# Enterprise IT Service Assistant
+
+FastAPI-based assistant for enterprise IT service requests, with an agent, knowledge base and tool integrations (Ollama client included).
+
+## Project layout
+
+The application code lives in the `Enterprise_IT_Service_Assistant/` subfolder:
+
+```
+Enterprise_IT_Service_Assistant/
+├── app/              # agent.py, knowledge.py, tools.py, config.py, main.py
+├── data/             # Knowledge / reference data
+├── static/           # Frontend assets
+├── tests/            # Tests
+├── requirements.txt
+├── run.py            # Entry point
+└── .env.example      # Copy to .env and fill in locally — never commit .env
+```
+
+## Run locally
+
+```bash
+git clone https://github.com/bharathgurujala/Enterprise_IT_Service_Assistant.git
+cd Enterprise_IT_Service_Assistant/Enterprise_IT_Service_Assistant
+pip install -r requirements.txt
+cp .env.example .env   # then fill in your local values
+python run.py
+```
