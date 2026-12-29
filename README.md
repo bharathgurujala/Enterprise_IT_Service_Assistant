@@ -26,3 +26,12 @@ pip install -r requirements.txt
 cp .env.example .env   # then fill in your local values
 python run.py
 ```
+
+## Run tests
+
+The unit tests in `Enterprise_IT_Service_Assistant/tests/` cover the tool layer (asset and ticket lookup, support teams, incident drafts) and need no API key or running server:
+
+```bash
+cd Enterprise_IT_Service_Assistant
+python -m unittest discover -s tests -v
+```
