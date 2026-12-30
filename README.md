@@ -27,6 +27,17 @@ cp .env.example .env   # then fill in your local values
 python run.py
 ```
 
+## Ollama prerequisite
+
+The assistant calls a local Ollama server (default `http://localhost:11434`, set `OLLAMA_BASE_URL` in `.env` to change it). Install Ollama, start it, and pull the two default models before running the app:
+
+```bash
+ollama pull qwen2.5:3b
+ollama pull nomic-embed-text
+```
+
+`CHAT_MODEL` and `EMBED_MODEL` in `.env` override these defaults.
+
 ## Run tests
 
 The unit tests in `Enterprise_IT_Service_Assistant/tests/` cover the tool layer (asset and ticket lookup, support teams, incident drafts) and need no API key or running server:
